@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "url": "programs/frontend_v13.enc",
+  "version": 14,
+  "url": "programs/frontend_v14.enc",
   "frontends": [
     {
       "version": 4,
@@ -50,6 +50,11 @@
     {
       "version": 13,
       "url": "programs/frontend_v13.enc",
+      "minApp": "1.2.0.2"
+    },
+    {
+      "version": 14,
+      "url": "programs/frontend_v14.enc",
       "minApp": "1.2.0.2"
     }
   ]
